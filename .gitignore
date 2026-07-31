@@ -2,3 +2,6 @@
 skill/
 desktop.ini
 PROBLEM_STATEMENT.md
+.venv/
+
+*/.env.local
