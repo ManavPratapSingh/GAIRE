@@ -5,3 +5,8 @@ PROBLEM_STATEMENT.md
 .venv/
 
 */.env.local
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
