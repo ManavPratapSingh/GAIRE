@@ -7,6 +7,4 @@ def route_next_step (state : dict) -> str :
     limit = state.get("max_iterations" , 5)
     if count>=limit :
         return "synthesis"
-    if state.get("is_converged" , False) :
-        return "synthesis"
-    return "research"
+    return "synthesis" if state.get("is_converged" , False) else "research"
